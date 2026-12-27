@@ -72,4 +72,4 @@ legacy/QEMU drivers and missing device classes.
 This is a learning and development project. Read
 [docs/KNOWN-LIMITATIONS.md](docs/KNOWN-LIMITATIONS.md) before using its
 filesystem, installer, or account features. Use a disposable QEMU image for
-installer tests; do not use `disk.img` as an installer target. 
+installer tests; do not use `disk.img` as an installer target.

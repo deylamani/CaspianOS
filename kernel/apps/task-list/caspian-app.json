@@ -1,0 +1,8 @@
+{
+  "format": "CAPP/1",
+  "id": "task-list",
+  "version": "1.0.0",
+  "title": "Task List",
+  "abi": 1,
+  "sources": ["main.c"]
+}

@@ -1,0 +1,8 @@
+{
+  "format": "CAPP/1",
+  "id": "csv-viewer",
+  "version": "1.0.0",
+  "title": "CSV Viewer",
+  "abi": 1,
+  "sources": ["main.c"]
+}

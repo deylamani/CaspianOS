@@ -1,0 +1,8 @@
+{
+  "format": "CAPP/1",
+  "id": "sdk-counter",
+  "version": "1.0.0",
+  "title": "SDK Counter",
+  "abi": 1,
+  "sources": ["main.c"]
+}

@@ -1,0 +1,8 @@
+{
+  "format": "CAPP/1",
+  "id": "cpp-greeting",
+  "version": "1.0.0",
+  "title": "C++ Greeting",
+  "abi": 1,
+  "sources": ["main.cpp"]
+}
